@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard Meta Ads</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<header>
+  <h1>📊 Dashboard Facebook Ads</h1>
+  <button id="connectBtn">Conectar Conta de Anúncios</button>
+</header>
+
+<section class="cards">
+  <div class="card">
+    <h3>Gasto Total</h3>
+    <p id="spent">R$ 0,00</p>
+  </div>
+  <div class="card">
+    <h3>Leads</h3>
+    <p id="leads">0</p>
+  </div>
+  <div class="card">
+    <h3>CPC Médio</h3>
+    <p id="cpc">R$ 0,00</p>
+  </div>
+</section>
+
+<section class="charts">
+  <canvas id="spendChart"></canvas>
+</section>
+
+<section class="analysis">
+  <h2>Análise Automática</h2>
+  <p id="analysisText">Conecte sua conta para visualizar os dados.</p>
+</section>
+
+<script src="js/dashboard.js"></script>
+</body>
+</html>
